@@ -25,9 +25,11 @@ Software:
 * install openvpn
 * setup vpnunlimited to work with openvpn
 * write bash script for turning on/off vpn
-   *configure symbolic link to turn on vpnconnect
-   *configure symbolic link to turn off vpndisconnect
+   *configure symbolic link to turn on: command is vpnconnect
+   *configure symbolic link to turn off: command is vpndisconnect
 * install git
 * install pathogen
 * install nerdTREE
+* install weechat -- need to learn how to use
+
 
