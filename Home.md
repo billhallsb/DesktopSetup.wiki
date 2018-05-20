@@ -23,13 +23,17 @@ Software:
 * install vim
 * install curl
 * install openvpn
-* setup vpnunlimited to work with openvpn
-* write bash script for turning on/off vpn
+* setup vpnunlimited to work with openvpn   ***config file not uploaded to github, regenerate as needed***
+* write bash script for turning on/off vpn  ***scripts are written and uploaded to github***
    *configure symbolic link to turn on: command is vpnconnect
    *configure symbolic link to turn off: command is vpndisconnect
 * install git
-* install pathogen
-* install nerdTREE
+
+Vim:
+* install pathogen for vim
+* install nerdTREE for vim
 * install weechat -- need to learn how to use
+* modify vim so nerdTREE closes if no other files are open. This is in my .vimrc file 
+    *.vimrc uploaded to github
 
 
